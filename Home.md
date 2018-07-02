@@ -1,3 +1,3 @@
-* [Initial Tasks](initial tasks)
+* [Initial Tasks](initial_tasks)
 * [Random Notes](random_notes)
 
