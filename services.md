@@ -19,3 +19,5 @@ _... only to capture them, so they don't repeat. Not necessarily for considerati
 * Shower
 
 * Indirect lighting combined with shelf around top of room
+
+* Individual lockable bins
