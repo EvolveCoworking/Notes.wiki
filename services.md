@@ -15,3 +15,5 @@ _... only to capture them, so they don't repeat. Not necessarily for considerati
 * Rack or custom shelves in bathroom for supplies
 
 * Flash heater in bathroom
+
+* Indirect lighting combined with shelf around top of room
