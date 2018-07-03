@@ -1,4 +1,5 @@
 1. Internet
+1. Carpet Cleaning
 1. Desks and Chairs
 1. Move Couch
 1. Electrical Outlets, including in the middle of the floor
